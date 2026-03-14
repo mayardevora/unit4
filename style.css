@@ -1,0 +1,81 @@
+/* Your CSS styles here */
+body {
+    background-image: radial-gradient(cicle at center, lightblue,white,blue);
+    position: relative;
+}
+h1 {
+    font-family: Cambria;
+    text-align:  center;
+    color: plum;
+    font-size: x-large;
+    display: block;
+    padding: 10px;
+}
+p{
+    font-family: Cambria;
+    color: plum;
+    font-size: small;
+
+}
+h2{
+    font-family: Cambria;
+    color: plum;
+    text-align: center;
+    font-size: medium;
+    border-width: 3px;
+    border-style: dotted;
+    border-color: darkblue;
+}
+h3{
+    font-family: Cambria;
+    color: plum;
+    text-align: center;
+    font-size: medium;
+    border-style: dotted;
+    border-width: 3px;
+    border-color: darkblue;
+}
+.topnav {
+    background-color: gray;
+    overflow: hidden; 
+    width: 100%; 
+    position: absolute;
+    top: 100px; 
+    z-index: 1000; 
+}
+.topnav a {
+    float: left;
+    color: gray;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none; 
+}
+.topnav a:hover {
+    background-color: whitesmoke;
+    color: black;
+}
+.topnav a.active {
+    background-color: darkblue;
+    color: white;
+}
+.Summon.jpg.JPG{
+    width: 150px;
+    height: 75px;
+    object-fit: cover;
+    border-width: 15px;
+    border-color: black;
+}
+.Dogs.jpeg {
+    width: 100px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.boys.jpeg {
+    width: 100px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
